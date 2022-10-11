@@ -8,6 +8,8 @@
 # This differ form students from the fields department and current appiliation
 # Alumini details may overwrite the details filled in the Student form
 
+import utils.transport
+import utils.session
 import requests
 import os
 import gdown  # pip install gdown
