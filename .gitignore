@@ -24,5 +24,6 @@ personalNotes.txt
 *.pyc
 # force rebuild
 
-.vscode
 .DS_Store
+config.bat
+node_modules
